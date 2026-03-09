@@ -1,0 +1,12 @@
+{
+  "pub_key": "BLS_VER_KEY~aOmKbSsVdiRc9PvnXAUc5LvLfbUvP1igbvZngjADxyd9V3khBVFKRob7XYte4HTEz8zHhZGB8-due0O7ZwMTJKAMtQ16qYxiZarae58aF0CzeB5y4VdbqKV9iCodpVUAN-4XZRBw8K2vKmROUzxLuDe8BmHvPiVDdPW4Mik4QBDn",
+  "name": "InfraSingularity-mainnet",
+  "description": "InfraSingularity is a pioneering investor and builder dedicated to advancing the Web3 ecosystem.",
+  "company_name": "InfraSingularity",
+  "company_website": "https://infrasingularity.com/",
+  "client_version": "v1.0.0",
+  "icon": {
+    "14x14": { "@1x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-14.png", "@2x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-28.png", "@3x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-42.png" },
+    "24x24": { "@1x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-24.png", "@2x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-48.png", "@3x": "https://raw.githubusercontent.com/varunguptais/espresso-is-metadata/refs/heads/main/icon-72.png" }
+  }
+}
